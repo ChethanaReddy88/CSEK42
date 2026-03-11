@@ -1,0 +1,60 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+
+.top{
+    background:#e9ecef;
+    padding:60px;
+}
+
+.top h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.top p{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.blue-btn{
+    padding:10px 20px;
+    background:#007bff;
+    border:none;
+    color:white;
+}
+
+.section{
+    display:flex;
+    padding:50px 60px;
+    gap:40px;
+}
+
+.box{
+    width:33%;
+}
+
+.box h2{
+    margin-bottom:15px;
+}
+
+.box p{
+    margin-bottom:15px;
+}
+
+.gray-btn{
+    padding:8px 15px;
+    background:#6c757d;
+    border:none;
+    color:white;
+}
+
+/* Footer */
+footer{
+    padding:20px 60px;
+    color:gray;
+}

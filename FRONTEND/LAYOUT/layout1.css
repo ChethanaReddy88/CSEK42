@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+
+
+.container{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 280px);
+
+    max-width:1200px;
+    margin:40px auto;
+}
+
+
+
+.child{
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;   
+    text-align:center;    
+}
+
+
+
+
+h1{
+    font-size:28px;
+    font-weight:600;
+}
+
+h2{
+    font-size:22px;
+    margin:10px 0;
+}
+
+h3{
+    font-size:13px;
+    letter-spacing:2px;
+    font-weight:600;
+}
+
+.small{
+    font-size:12px;
+    letter-spacing:2px;
+    color:#777;
+}
+
+p{
+    font-size:14px;
+    color:#666;
+    margin-top:10px;
+    line-height:1.5;
+}
+
+a{
+    margin-top:10px;
+    text-decoration:none;
+    color:#0077ff;
+    font-size:14px;
+}
+
+img{
+    width:160px;     /* bigger image */
+    margin-top:15px;
+}
+
+
+/* Button styling */
+button{
+    margin-top:15px;
+    padding:8px 20px;
+    border:none;
+    background:white;
+    cursor:pointer;
+    font-weight:600;
+}
+
+
+/* Row 1 */
+.child1{
+    grid-column:1/3;
+    grid-row:1/2;
+    background:#f7f7f7;
+}
+
+.child2{
+    grid-column:3/5;
+    grid-row:1/2;
+    background:#ededed;
+    text-align:center;
+}
+
+/* Row 2 */
+.child3{
+    grid-column:1/2;
+    grid-row:2/3;
+    background:#f05a3f;
+    color:white;
+    text-align:center;
+}
+
+.child4{
+    grid-column:2/3;
+    grid-row:2/3;
+    background:#ffffff;
+}
+
+.child8{
+    grid-column:3/4;
+    grid-row:2/3;
+    background:#f7f7f7;
+    text-align:center;
+}
+
+.child5{
+    grid-column:4/5;
+    grid-row:2/4;
+    background:linear-gradient(to bottom, #8e5cf7, #a66cff);
+    color:white;
+    text-align:center;
+}
+
+.child5 p{
+    color:white;
+}
+.child5 button{
+    background:#ffd54f;
+    border-radius:20px;
+    padding:10px 25px;
+}
+
+
+/* Row 3 */
+.child7{
+    grid-column:1/2;
+    grid-row:3/4;
+    background:#e5e5e5;
+    text-align:center;
+}
+
+.child6{
+    grid-column:2/4;
+    grid-row:3/4;
+    background:#7fb2b2;
+    color:white;
+    text-align:center;
+}
